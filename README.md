@@ -1,23 +1,14 @@
-### Tuan Anh — Digital IC Verification & Software Systems Engineer
+### Hi, I'm Tuan Anh
 
-Working across **RTL Design & Digital Verification** (VHDL, Verilog, SystemVerilog, AMD Spartan-7 FPGA) and **Deterministic Python / Web3 / AI Systems**.
+I build small systems and check that they work: tiny AI models meant for hardware, and tools that help freelancers get paid. Based in Vietnam.
 
-**[Live Portfolio & ATS Resume →](https://tuananh810-fake.github.io/portfolio/)**
+**[See my portfolio](https://tuananh810-fake.github.io/portfolio/)**
 
----
+| Project | What it does | Check it yourself |
+| :--- | :--- | :--- |
+| [TinyMobileFaceNet](https://github.com/tuananh810-fake/TinyMobileFaceNet) | A 213 KB face verification model that uses only whole numbers. 97.43% on LFW | 9 offline tests compare every layer bit for bit |
+| [OrbitEscrow](https://github.com/tuananh810-fake/orbit-escrow) | Freelance payment that moves only when 2 of 3 people sign (Stellar testnet) | [Run the live demo](https://tuananh810-fake.github.io/orbit-escrow/) |
+| [SolCheck VN](https://github.com/tuananh810-fake/solana-winter-demo) | Compares what Vietnamese freelancers receive by bank wire, Payoneer and USDC | [Try it](https://tuananh810-fake.github.io/solana-winter-demo/) |
+| [MinionGuard](https://github.com/tuananh810-fake/minion-guard) | Blocks a Python release that leaks keys or has unpinned packages | [Try it](https://tuananh810-fake.github.io/minion-guard/) |
 
-#### Featured Engineering Systems
-
-| Project | Domain | Key Verified Metrics | Links |
-| :--- | :--- | :--- | :--- |
-| **TinyMobileFaceNet** | FPGA / VHDL / Full-INT8 QAT | `XC7S25` Zero-DDR · `97.43%` 10-Fold LFW · `10/80` DSP48E1 · `18/45` BRAM · `10.17 ms` @ `100 MHz` · **GHDL 128/128 bit-exact** | [Repo & 28p RTL PDF](https://github.com/tuananh810-fake/TinyMobileFaceNet) |
-| **OrbitEscrow v3.3** | Stellar L1 / Soroban / x402 / MCP | `0.0000000 XLM` CAP-33 + CAP-15 lifecycle · 2-of-3 Multi-Sig (`masterWeight=0`) · **Soroban Protocol 30** live contract (`3.2 KB` WASM) · **HTTP 402 (`x402`)** USDC pay-per-audit · **9-tool MCP** · `19/19` tests | [Live App](https://tuananh810-fake.github.io/orbit-escrow/) · [Repo](https://github.com/tuananh810-fake/orbit-escrow) |
-| **MinionGuard v2.1** | Python / OpenMinion 0.1.26 / PoI | Modular pre-release & Cortensor config auditor · **10/10** SDK blocks (`MemoryBundle` delta, peer `Handoff`, `run_stream`) · **3-miner BFT PoI** ($D_{JS}$ + Cosine) · Confirmed upstream `#1177` · SARIF 2.1.0 · `25/25` tests | [Live Sandbox](https://tuananh810-fake.github.io/minion-guard/) · [Repo](https://github.com/tuananh810-fake/minion-guard) |
-| **SolCheck VN v2.3** | Solana Mainnet RPC / Solana Pay | Zero-backend VND remittance & offline SVG QR · pure-JS **Ed25519 ATA PDA** (`getMultipleAccounts`) · **Token-2022 Confidential Transfers** audit · `10/10` CI tests | [Live App](https://tuananh810-fake.github.io/solana-winter-demo/) · [Repo](https://github.com/tuananh810-fake/solana-winter-demo) |
-| **PrivaGuard Hybrid AI** | TypeScript / Gemini Nano | On-device PII shielding in RAM (`0` secrets leaked to Cloud Gemini via Firebase AI Logic) | [Live App](https://buildhybridai-tuananh.web.app) · [Repo](https://github.com/tuananh810-fake/privaguard-hybrid-ai) |
-
----
-
-#### Core Stack
-- **Hardware & Verification:** VHDL, Verilog, SystemVerilog, FSM/FSMD, Self-Checking Testbenches, GHDL, AMD Vivado, Python Golden Reference Models
-- **Software, Web3 & AI:** Python 3, TypeScript, Node.js, Rust (Soroban), Stellar/Solana SDKs, PyTorch QAT, Gemini API, MCP / JSON-RPC, CI/CD Tooling
+**How I use AI:** AI coding tools wrote most of the code in my recent projects. I choose the problem, set the rules, run the tests and decide what to fix or drop. Each project says what is still missing.

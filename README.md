@@ -1,6 +1,6 @@
 ### Hi, I'm Tuan Anh
 
-I build small systems and check that they work: tiny AI models meant for hardware, and tools that help freelancers get paid. Based in Vietnam.
+I build small systems and check that they work: tiny AI models meant for hardware, and tools that help freelancers get paid. I'm a third-year Computer Engineering student at VNU University of Engineering and Technology (UET), Vietnam, and I'm looking for an internship.
 
 **[See my portfolio](https://tuananh810-fake.github.io/portfolio/)**
 
